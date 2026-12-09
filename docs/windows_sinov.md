@@ -48,19 +48,19 @@ Ikki usuldan biri tanlanadi: Git yoki GitHub’dagi ZIP. Natija bir xil bo‘lad
 
 ```powershell
 cd "D:\Dissertatsiyaga oid\Robiyaxon"
-git clone https://github.com/Abduvokhobov5888/blutlik_texnologiya.git BulutSkan
+git clone https://github.com/robiyaxonabduvakhobova-hash/blutlik_texnologiya.git BulutSkan
 cd BulutSkan
 ```
 
 Agar `git clone` proksi xatosi bilan to‘xtasa, proksini faqat shu buyruq uchun bering (u hech qayerga saqlanmaydi):
 
 ```powershell
-git -c http.proxy=http://PROKSI:PORT clone https://github.com/Abduvokhobov5888/blutlik_texnologiya.git BulutSkan
+git -c http.proxy=http://PROKSI:PORT clone https://github.com/robiyaxonabduvakhobova-hash/blutlik_texnologiya.git BulutSkan
 ```
 
 `PROKSI:PORT` qiymatini `docker info --format "{{.HTTPSProxy}}"` buyrug‘i ko‘rsatadi.
 
-**ZIP bilan:** GitHub’da repozitoriy sahifasini oching (https://github.com/Abduvokhobov5888/blutlik_texnologiya), **Code → Download ZIP** ni bosing va arxivni `D:\Dissertatsiyaga oid\Robiyaxon\BulutSkan` papkasiga oching. Arxiv ichidagi `blutlik_texnologiya-main` papkasining **ichidagi narsalar** `BulutSkan` ga tushishi kerak: `BulutSkan\pyproject.toml` to‘g‘ridan-to‘g‘ri shu papkada turishi lozim.
+**ZIP bilan:** GitHub’da repozitoriy sahifasini oching (https://github.com/robiyaxonabduvakhobova-hash/blutlik_texnologiya), **Code → Download ZIP** ni bosing va arxivni `D:\Dissertatsiyaga oid\Robiyaxon\BulutSkan` papkasiga oching. Arxiv ichidagi `blutlik_texnologiya-main` papkasining **ichidagi narsalar** `BulutSkan` ga tushishi kerak: `BulutSkan\pyproject.toml` to‘g‘ridan-to‘g‘ri shu papkada turishi lozim.
 
 ### 2.1. Yangi versiyaga o‘tish
 
