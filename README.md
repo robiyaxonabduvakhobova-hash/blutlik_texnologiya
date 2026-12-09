@@ -1,12 +1,12 @@
 # BulutSkan
 
-[![build](https://github.com/Abduvokhobov5888/blutlik_texnologiya/actions/workflows/build.yml/badge.svg)](https://github.com/Abduvokhobov5888/blutlik_texnologiya/actions/workflows/build.yml)
+[![build](https://github.com/robiyaxonabduvakhobova-hash/blutlik_texnologiya/actions/workflows/build.yml/badge.svg)](https://github.com/robiyaxonabduvakhobova-hash/blutlik_texnologiya/actions/workflows/build.yml)
 
 ## ⬇️ Yuklab olish (Windows)
 
-**[BulutSkan_Setup.exe ni yuklab olish](https://github.com/Abduvokhobov5888/blutlik_texnologiya/releases/latest/download/BulutSkan_Setup.exe)** — Windows 10/11, 64-bit, ~25 MB. Python va git kerak emas.
+**[BulutSkan_Setup.exe ni yuklab olish](https://github.com/robiyaxonabduvakhobova-hash/blutlik_texnologiya/releases/latest/download/BulutSkan_Setup.exe)** — Windows 10/11, 64-bit, ~25 MB. Python va git kerak emas.
 
-Barcha versiyalar va fayl tekshiruvi (`SHA256SUMS.txt`): [Releases](https://github.com/Abduvokhobov5888/blutlik_texnologiya/releases/latest). O‘rnatish yo‘riqnomasi: [docs/windows_ornatish.md](docs/windows_ornatish.md).
+Barcha versiyalar va fayl tekshiruvi (`SHA256SUMS.txt`): [Releases](https://github.com/robiyaxonabduvakhobova-hash/blutlik_texnologiya/releases/latest). O‘rnatish yo‘riqnomasi: [docs/windows_ornatish.md](docs/windows_ornatish.md).
 
 ---
 
@@ -32,7 +32,7 @@ BulutSkan bulutli infratuzilma kodi (IaC) va konteyner obrazlarini bir nechta oc
 
 ### Windows (tavsiya etiladi)
 
-1. [BulutSkan_Setup.exe](https://github.com/Abduvokhobov5888/blutlik_texnologiya/releases/latest/download/BulutSkan_Setup.exe) faylini yuklab oling (havola har doim eng so‘nggi versiyani beradi).
+1. [BulutSkan_Setup.exe](https://github.com/robiyaxonabduvakhobova-hash/blutlik_texnologiya/releases/latest/download/BulutSkan_Setup.exe) faylini yuklab oling (havola har doim eng so‘nggi versiyani beradi).
 2. O‘rnatuvchini ishga tushiring. Administrator huquqi, Python yoki git kerak emas.
 3. Ish stolidagi **BulutSkan** belgisini bosing. Brauzer ochiladi: administrator akkauntini yarating, so‘ng sozlash ustasi Docker, vositalar va bazalarni tekshiradi.
 
