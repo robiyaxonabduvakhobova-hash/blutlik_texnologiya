@@ -26,7 +26,7 @@ bulutskan:
       - .bulutskan/db/
   before_script:
     - apt-get update -qq && apt-get install -y -qq --no-install-recommends docker.io git >/dev/null
-    - pip install -q "bulutskan @ git+https://github.com/Abduvokhobov5888/blutlik_texnologiya@${BULUTSKAN_REF}"
+    - pip install -q "bulutskan @ git+https://github.com/robiyaxonabduvakhobova-hash/blutlik_texnologiya@${BULUTSKAN_REF}"
     - bulutskan tools pull
     # Checkov obrazi yig‘iladi va ID si qulflanadi (birinchi ishonch tamoyili).
     - bulutskan tools build-checkov

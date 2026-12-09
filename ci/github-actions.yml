@@ -34,7 +34,7 @@ jobs:
           python-version: "3.12"
 
       - name: BulutSkan’ni o‘rnatish
-        run: pip install "bulutskan @ git+https://github.com/Abduvokhobov5888/blutlik_texnologiya@${BULUTSKAN_REF}"
+        run: pip install "bulutskan @ git+https://github.com/robiyaxonabduvakhobova-hash/blutlik_texnologiya@${BULUTSKAN_REF}"
 
       # Zaifliklar bazalari kuniga bir marta yangilanadi, qolgan ishga tushirishlarda keshdan olinadi.
       - name: Bazalar keshi
